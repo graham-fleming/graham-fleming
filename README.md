@@ -32,7 +32,7 @@ I'm a engineer dedicated to building reliable, efficient, and innovative systems
 ## 🌐 Connect
 
 - 🌎 [Website](https://grahamfleming.com)
-- 🐦 [X](https://x.com/grahamfleming_)
+- 𝕏 [X](https://x.com/grahamfleming)
 - 💼 [LinkedIn](https://www.linkedin.com/in/grahamfleming-dev/)
 - 📝 [Hashnode](https://grahamfleming.hashnode.dev)
 
